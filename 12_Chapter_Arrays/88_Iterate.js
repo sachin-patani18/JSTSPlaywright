@@ -30,6 +30,8 @@ for (let [i, test] of tests.entries()) {
     console.log(i, test);
 }
 
+console.log( " ------------------------");
+
 
 let students = ["methis", "senthil", "ajay", "rahul"];
 

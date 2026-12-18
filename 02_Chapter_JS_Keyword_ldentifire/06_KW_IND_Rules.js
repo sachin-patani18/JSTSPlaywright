@@ -32,8 +32,7 @@ var sachin$patani = "Hello";
 console.log(sachin$patani);
 
 var sachinu1234 = "Hello";
-console.log(sachinu1234);   
+console.log(sachinu1234); 
 
 // var sachin patani = "Hello";
 // console.log(sachin patani);  // We cannot use space in variable name. It will give an error.
-

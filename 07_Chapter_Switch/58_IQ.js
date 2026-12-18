@@ -1,4 +1,4 @@
-let status = 0;
+let status = false;
 console.log(typeof status);
 switch (status) { // // === Strict, value and data type both of them shoul be same.
 

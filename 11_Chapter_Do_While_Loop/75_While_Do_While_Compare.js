@@ -13,3 +13,13 @@ do {
     console.log(a);
     a++;
 } while (a < 10);
+
+
+
+let i = 1;
+
+do {
+
+    console.log(i);
+    i++;
+} while (i < 20);
